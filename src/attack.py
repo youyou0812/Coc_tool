@@ -1,9 +1,9 @@
 import pyautogui
 import keyboard
 import time
-from heroes import roi, reine, warden, championne
-from troupes import nombre
-from verifier import verification
+from src import heroes
+from src import placement
+from src import verifier
 
 def attaque():
     while True:
@@ -24,16 +24,14 @@ def attaque():
 
 def placer():
     time.sleep(2)
-    nombre(8, 0)
-    nombre(3, 1)
-    nombre(1, 2)
-    time.sleep(1)
-    roi()
-    warden()
-    reine()
-    championne()
-    verification()
-
-while True:
-    attaque()
-    placer()
+    placement.nombre(8, 0)
+    placement.nombre(3, 1)
+    placement.nombre(1, 2)
+    time.sleep(0.2)
+    heroes.roi()
+    heroes.warden()
+    heroes.reine()
+    heroes.championne()
+    time.sleep(0.2)
+    placement.lightning()
+    verifier.verification()
