@@ -1,8 +1,5 @@
 import time, keyboard, pyautogui
 
-
-
-
 def roi():
     keyboard.press_and_release("v")
     time.sleep(0.1)

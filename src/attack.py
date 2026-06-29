@@ -3,7 +3,6 @@ import keyboard
 import time
 from src import heroes
 from src import placement
-from src import verifier
 
 def attaque():
     while True:
@@ -33,5 +32,4 @@ def placer():
     heroes.reine()
     heroes.championne()
     time.sleep(0.2)
-    placement.lightning()
-    verifier.verification()
+    placement.rage()
