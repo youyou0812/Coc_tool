@@ -22,7 +22,7 @@ def attaque():
             pass
 
 def placer():
-    time.sleep(2)
+    time.sleep(5)
     placement.nombre(8, 0)
     placement.nombre(3, 1)
     placement.nombre(1, 2)
