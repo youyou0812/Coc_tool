@@ -7,7 +7,7 @@ positions_rage = ["s", "r", "y", "t"]
 
 def nombre(n, index_depart):
     keyboard.press_and_release(troupes[index_depart])
-    for nbr in range(n+1):
+    for nbr in range(n):
         keyboard.press_and_release(positions[(nbr%4)])
         time.sleep(0.2)
 
