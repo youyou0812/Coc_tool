@@ -33,4 +33,3 @@ def placer():
     heroes.championne()
     time.sleep(0.2)
     placement.rage()
-    pass

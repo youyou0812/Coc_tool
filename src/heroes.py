@@ -1,4 +1,4 @@
-import time, keyboard, pyautogui
+import time, keyboard
 
 def roi():
     keyboard.press_and_release("v")
